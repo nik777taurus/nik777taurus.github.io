@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="ru" data-bs-theme="dark">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Николай — Fullstack JS Developer</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <style>
+    :root {
+      --accent: #38bdf8;
+    }
+
+    body {
+      background-color: #0f172a;
+    }
+
+    .hero {
+      padding: 4rem 0 3rem;
+    }
+
+    .hero .subtitle {
+      color: var(--accent);
+      font-weight: 600;
+    }
+
+    .project-card {
+      background-color: #1e293b;
+      border: 1px solid #334155;
+      transition: transform 0.15s ease, border-color 0.15s ease;
+    }
+
+    .project-card:hover {
+      transform: translateY(-3px);
+      border-color: var(--accent);
+    }
+
+    .stack-badge {
+      font-size: 0.75rem;
+      background-color: #0f172a;
+      border: 1px solid #334155;
+      color: var(--accent);
+      padding: 0.25rem 0.6rem;
+      border-radius: 999px;
+    }
+
+    .project-card .card-title {
+      font-size: 1.1rem;
+    }
+
+    footer {
+      border-top: 1px solid #334155;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="container">
+    <header class="hero">
+      <div class="row align-items-center">
+        <div class="col-lg-8">
+          <h1 class="display-5 fw-bold mb-2">Николай</h1>
+          <p class="subtitle fs-5 mb-3">Fullstack JS Developer · React / Node.js</p>
+          <p class="text-secondary mb-4" style="max-width: 640px;">
+            Разрабатываю веб-приложения от интерфейса до API. Сертификат профессии
+            Fullstack-разработчик JS (Skillbox) и опыт учебных стажировок.
+          </p>
+          <div class="d-flex flex-wrap gap-2">
+            <a href="https://github.com/nik777taurus" target="_blank" rel="noopener" class="btn btn-outline-light">
+              <i class="bi bi-github me-2"></i>GitHub
+            </a>
+            <a href="resume.pdf" target="_blank" rel="noopener" class="btn btn-primary">
+              <i class="bi bi-file-earmark-pdf me-2"></i>Скачать резюме
+            </a>
+            <a href="mailto:your-email@example.com" class="btn btn-outline-secondary">
+              <i class="bi bi-envelope me-2"></i>Email
+            </a>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <section class="pb-5">
+      <h2 class="h3 mb-4">Проекты</h2>
+      <div class="row g-4">
+
+        <!-- 1 -->
+        <div class="col-md-6">
+          <article class="card project-card h-100 shadow-sm">
+            <div class="card-body d-flex flex-column">
+              <h3 class="card-title mb-2">Проект 1 — CRM-система</h3>
+              <p class="card-text text-secondary">CRM для управления клиентами и сделками: авторизация, роли, CRUD,
+                аналитика.</p>
+              <div class="d-flex flex-wrap gap-2 mb-3">
+                <span class="stack-badge">React</span><span class="stack-badge">Node.js</span>
+                <span class="stack-badge">Express</span><span class="stack-badge">PostgreSQL</span>
+              </div>
+              <div class="mt-auto d-flex gap-2">
+                <a href="#" class="btn btn-sm btn-outline-primary"><i class="bi bi-code-slash me-1"></i>Код</a>
+                <a href="#" class="btn btn-sm btn-primary"><i class="bi bi-box-arrow-up-right me-1"></i>Демо</a>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- 2 -->
+        <div class="col-md-6">
+          <article class="card project-card h-100 shadow-sm">
+            <div class="card-body d-flex flex-column">
+              <h3 class="card-title mb-2">Проект 2 — REST API</h3>
+              <p class="card-text text-secondary">API для управления задачами с JWT-аутентификацией и разграничением
+                ролей.</p>
+              <div class="d-flex flex-wrap gap-2 mb-3">
+                <span class="stack-badge">Node.js</span><span class="stack-badge">Express</span>
+                <span class="stack-badge">JWT</span><span class="stack-badge">MongoDB</span>
+              </div>
+              <div class="mt-auto d-flex gap-2">
+                <a href="#" class="btn btn-sm btn-outline-primary"><i class="bi bi-code-slash me-1"></i>Код</a>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- 3 -->
+        <div class="col-md-6">
+          <article class="card project-card h-100 shadow-sm">
+            <div class="card-body d-flex flex-column">
+              <h3 class="card-title mb-2">Проект 3 — SPA с API</h3>
+              <p class="card-text text-secondary">Одностраничное приложение с загрузкой данных из публичного API,
+                поиском и фильтрацией.</p>
+              <div class="d-flex flex-wrap gap-2 mb-3">
+                <span class="stack-badge">React</span><span class="stack-badge">TypeScript</span>
+                <span class="stack-badge">Axios</span><span class="stack-badge">Tailwind</span>
+              </div>
+              <div class="mt-auto d-flex gap-2">
+                <a href="#" class="btn btn-sm btn-outline-primary"><i class="bi bi-code-slash me-1"></i>Код</a>
+                <a href="#" class="btn btn-sm btn-primary"><i class="bi bi-box-arrow-up-right me-1"></i>Демо</a>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- 4 -->
+        <div class="col-md-6">
+          <article class="card project-card h-100 shadow-sm">
+            <div class="card-body d-flex flex-column">
+              <h3 class="card-title mb-2">Проект 4 — Telegram-бот</h3>
+              <p class="card-text text-secondary">Бот для напоминаний с хранением задач в SQLite. Автоматизация
+                уведомлений.</p>
+              <div class="d-flex flex-wrap gap-2 mb-3">
+                <span class="stack-badge">Node.js</span><span class="stack-badge">Telegram Bot API</span>
+                <span class="stack-badge">SQLite</span>
+              </div>
+              <div class="mt-auto d-flex gap-2">
+                <a href="#" class="btn btn-sm btn-outline-primary"><i class="bi bi-code-slash me-1"></i>Код</a>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- 5 -->
+        <div class="col-md-6">
+          <article class="card project-card h-100 shadow-sm">
+            <div class="card-body d-flex flex-column">
+              <h3 class="card-title mb-2">Проект 5 — Интернет-магазин</h3>
+              <p class="card-text text-secondary">Витрина с корзиной, оформлением заказа и интеграцией платёжного API.
+              </p>
+              <div class="d-flex flex-wrap gap-2 mb-3">
+                <span class="stack-badge">React</span><span class="stack-badge">Redux</span>
+                <span class="stack-badge">Node.js</span><span class="stack-badge">Stripe</span>
+              </div>
+              <div class="mt-auto d-flex gap-2">
+                <a href="#" class="btn btn-sm btn-outline-primary"><i class="bi bi-code-slash me-1"></i>Код</a>
+                <a href="#" class="btn btn-sm btn-primary"><i class="bi bi-box-arrow-up-right me-1"></i>Демо</a>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- 6 -->
+        <div class="col-md-6">
+          <article class="card project-card h-100 shadow-sm">
+            <div class="card-body d-flex flex-column">
+              <h3 class="card-title mb-2">Проект 6 — Дашборд аналитики</h3>
+              <p class="card-text text-secondary">Визуализация бизнес-метрик: графики, фильтры, экспорт отчётов.</p>
+              <div class="d-flex flex-wrap gap-2 mb-3">
+                <span class="stack-badge">React</span><span class="stack-badge">Chart.js</span>
+                <span class="stack-badge">Express</span><span class="stack-badge">PostgreSQL</span>
+              </div>
+              <div class="mt-auto d-flex gap-2">
+                <a href="#" class="btn btn-sm btn-outline-primary"><i class="bi bi-code-slash me-1"></i>Код</a>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- 7 -->
+        <div class="col-md-6">
+          <article class="card project-card h-100 shadow-sm">
+            <div class="card-body d-flex flex-column">
+              <h3 class="card-title mb-2">Проект 7 — Сервис авторизации</h3>
+              <p class="card-text text-secondary">Микросервис аутентификации: регистрация, OAuth, восстановление пароля.
+              </p>
+              <div class="d-flex flex-wrap gap-2 mb-3">
+                <span class="stack-badge">Node.js</span><span class="stack-badge">Passport.js</span>
+                <span class="stack-badge">JWT</span><span class="stack-badge">Redis</span>
+              </div>
+              <div class="mt-auto d-flex gap-2">
+                <a href="#" class="btn btn-sm btn-outline-primary"><i class="bi bi-code-slash me-1"></i>Код</a>
+              </div>
+            </div>
+          </article>
+        </div>
+
+      </div>
+    </section>
+
+    <footer class="py-4 text-center text-secondary small">
+      © 2026 Николай · Портфолио на GitHub Pages
+    </footer>
+  </div>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
