@@ -1,0 +1,30 @@
+# Портфолио Fullstack JS Developer
+
+Персональный сайт-портфолио: [nik777taurus.github.io](https://nik777taurus.github.io)
+
+## Обо мне
+
+Fullstack-разработчик (React / Node.js). Сертификат профессии
+«Fullstack-разработчик JS» (Skillbox), опыт учебных стажировок.
+Разрабатываю веб-приложения от интерфейса до API.
+
+## Проекты
+
+| #   | Проект             | Стек                                 | Код    | Демо   |
+| --- | ------------------ | ------------------------------------ | ------ | ------ |
+| 1   | CRM-система        | React, Node.js, Express, PostgreSQL  | [#](#) | [#](#) |
+| 2   | REST API с JWT     | Node.js, Express, JWT, MongoDB       | [#](#) | —      |
+| 3   | SPA с внешним API  | React, TypeScript, Axios, Tailwind   | [#](#) | [#](#) |
+| 4   | Telegram-бот       | Node.js, Telegram Bot API, SQLite    | [#](#) | —      |
+| 5   | Интернет-магазин   | React, Redux, Node.js, Stripe        | [#](#) | [#](#) |
+| 6   | Дашборд аналитики  | React, Chart.js, Express, PostgreSQL | [#](#) | —      |
+| 7   | Сервис авторизации | Node.js, Passport.js, JWT, Redis     | [#](#) | —      |
+
+> Ссылки `#` — заглушки. Замена на реальные URL репозиториев и демо
+> по мере наполнения проектов.
+
+## Контакты
+
+- GitHub: [nik777taurus](https://github.com/nik777taurus)
+- Email: galeevn@list.ru
+- Резюме: [resume.pdf](./resume.pdf)
