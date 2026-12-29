@@ -14,7 +14,7 @@ Fullstack-разработчик (React / Node.js). Сертификат про�
 | --- | ---------------------------------- | ------------------------------------ | --------------------------------------------------------------- | ---------------------------------------------------- |
 | 1   | Blanchard — художественная галерея | HTML5, CSS3, JavaScript, Swiper      | [repo](https://github.com/nik777taurus/weblayout_final_project) | [demo](https://weblayoutfinalproject.vercel.app)     |
 | 2   | CRM — управление клиентами         | Node.js, JavaScript, REST API, Jest  | [repo](https://github.com/nik777taurus/frontend-pro)            | [demo](https://frontend-pro-crm-frontend.vercel.app) |
-| 3   | SPA с внешним API                  | React, TypeScript, Axios, Tailwind   | [#](#)                                                          | [#](#)                                               |
+| 3   | Briaton — каталог товаров          | HTML5, CSS3, JavaScript, Swiper      | [repo](https://github.com/nik777taurus/javaScript-new)          | [demo](https://javascript-new.vercel.app)            |
 | 4   | Telegram-бот                       | Node.js, Telegram Bot API, SQLite    | [#](#)                                                          | —                                                    |
 | 5   | Интернет-магазин                   | React, Redux, Node.js, Stripe        | [#](#)                                                          | [#](#)                                               |
 | 6   | Дашборд аналитики                  | React, Chart.js, Express, PostgreSQL | [#](#)                                                          | —                                                    |
